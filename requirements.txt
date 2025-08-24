@@ -1,19 +1,7 @@
-# Core PyTorch and ML dependencies
 torch>=2.2.0
 torchvision>=0.17.0
-
-# PyTorch Lightning (compatible with MLflow and latest PyTorch)
 pytorch-lightning>=2.1.0
-
-# MLflow (compatible with PyTorch Lightning 2.x)
 mlflow>=2.8.0
-
-# Computer Vision and COCO tools
 pycocotools>=2.0.6
-
-# Data Science and Core Python libraries (use latest compatible versions)
 numpy>=1.26.0
 Pillow>=9.5.0
-
-# Visualization
-matplotlib>=3.7.0

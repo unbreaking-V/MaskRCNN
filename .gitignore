@@ -3,7 +3,7 @@
 venv/
 
 #Ignore dataset folders
-dataset/
+dataset_rcnn/
 
 # Ignore mlflow tracking files
 mlruns/
